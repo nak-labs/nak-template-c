@@ -35,6 +35,15 @@ nak my-app.nak
 - `NAK_MANIFEST_SIZED` sets the version, the stack, the Frame Arena and the heap of the app.
 - The rustdoc of `nak-abi` describes every struct and constant of `nak.h` under the same name.
 
+## Help wanted
+
+`nak.h` covers the whole NAK ABI, but only a small part of the Rust SDK. It has containers, text, one button, a bump arena, route reading and logging. Two things are missing:
+
+- Most widgets of `nak-ui`, such as text fields, sliders, checkboxes, dropdowns and modals.
+- The networking calls of `nak-sdk` (`Query`, `Action` and `Stream`).
+
+Help is appreciated! Send pull requests for [`nak.h`](https://github.com/nak-labs/nak/blob/main/guests/hello-c/nak.h) to the [nak](https://github.com/nak-labs/nak) repository.
+
 ## License
 
 This template is licensed under [MIT-0](LICENSE) (MIT No Attribution).
