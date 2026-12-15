@@ -32,8 +32,8 @@ nak my-app.nak
 ## Next steps
 
 - Rename `NAME` in `Makefile` and the title in `main.c`. Two apps of one publisher need two names.
-- `NAK_MANIFEST_SIZED` sets the version, the stack, the Frame Arena and the heap of the app.
-- The rustdoc of `nak-abi` describes every struct and constant of `nak.h` under the same name.
+- `NAK_MANIFEST_SIZED` sets the version, the stack, the Frame Arena, the heap, and the manifest flags of the app.
+- The rustdoc of `nak-abi` describes every struct and constant of `nak.h` under the same names without the `Nak` or `NAK_` prefix.
 
 ## Help wanted
 
